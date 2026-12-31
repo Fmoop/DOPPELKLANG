@@ -1,0 +1,27 @@
+{
+  "id": "doppelklang",
+  "version": "0.1.1007",
+  "build": 1007,
+  "skin": "Pedal UI03 Silver",
+  "license": "LicenseRef-Freeware",
+  "distribution": "closed-source freeware",
+  "tested": [
+    {
+      "id": "doppelklang",
+      "version": "0.1.1007",
+      "device": "Akai Force",
+      "firmware": "3.11.0",
+      "date": "2026-12-31"
+    },
+    {
+      "id": "doppelklang",
+      "version": "0.1.1007",
+      "device": "MPC One Gen2",
+      "firmware": "3.11.0",
+      "date": "2026-12-31"
+    }
+  ],
+  "test_report_source": "FMooP user report, 2026-12-31",
+  "openmpc_tools_commit": "9605797be6443c2e1e0361b989f60c848cc4dcfb"
+}
+
